@@ -1,0 +1,16 @@
+node_modules/
+dist/
+target/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+.idea/
+.vscode/
+.DS_Store
+
+# Datasets and snapshots stay out of the repository.
+/data/raw/
+/worker/*.png
